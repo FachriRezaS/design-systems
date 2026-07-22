@@ -18,7 +18,7 @@ importers:
         specifier: ^1.18.1
         version: 1.18.1
     devDependencies:
-      '@design-system/tsconfig':
+      '@fachrirezas/tsconfig':
         specifier: workspace:*
         version: link:../tsconfig
       typescript:
@@ -31,7 +31,7 @@ importers:
         specifier: ^18.0.0 || ^19.0.0
         version: 19.2.7
     devDependencies:
-      '@design-system/tsconfig':
+      '@fachrirezas/tsconfig':
         specifier: workspace:*
         version: link:../tsconfig
       '@types/react':

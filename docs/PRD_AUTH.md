@@ -1,6 +1,6 @@
 # Product Requirement Document (PRD): Auth Library
 
-* **Library Name:** `@design-system/auth`
+* **Library Name:** `@fachrirezas/auth`
 * **Status:** In Development (Completed)
 * **Target Audience:** Frontend Engineers
 * **Author / Owner:** Core Frontend Team

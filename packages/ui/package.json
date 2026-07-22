@@ -1,5 +1,5 @@
 {
-  "name": "@design-system/ui",
+  "name": "@fachrirezas/ui",
   "version": "1.0.0",
   "main": "dist/ui.cjs.js",
   "module": "dist/ui.es.js",
@@ -83,5 +83,12 @@
     "@radix-ui/react-tooltip": "^1.2.13",
     "date-fns": "^4.4.0",
     "react-day-picker": "^10.0.1"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FachriRezaS/design-systems.git"
   }
 }

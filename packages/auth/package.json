@@ -1,5 +1,5 @@
 {
-  "name": "@design-system/auth",
+  "name": "@fachrirezas/auth",
   "version": "1.0.0",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -9,10 +9,17 @@
   },
   "devDependencies": {
     "typescript": "^5.0.0",
-    "@design-system/tsconfig": "workspace:*",
+    "@fachrirezas/tsconfig": "workspace:*",
     "@types/react": "^18.0.0"
   },
   "peerDependencies": {
     "react": "^18.0.0 || ^19.0.0"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FachriRezaS/design-systems.git"
   }
 }

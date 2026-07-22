@@ -1,7 +1,7 @@
-# @design-system/ui
+# @fachrirezas/ui
 
 ## Deskripsi
-Paket `@design-system/ui` adalah kumpulan komponen antarmuka pengguna (UI) reaktif dan *reusable* yang dibangun menggunakan **React** dan disandingkan dengan **Tailwind CSS v4**. Paket ini sepenuhnya menganut asas *Headless UI/Composition Pattern* sehingga memberikan kebebasan merangkai bagi para pengembang (*developer*), dihiasi dengan prinsip desain Material Design 3 (M3) untuk memberikan nuansa premium, bersih, dan modern.
+Paket `@fachrirezas/ui` adalah kumpulan komponen antarmuka pengguna (UI) reaktif dan *reusable* yang dibangun menggunakan **React** dan disandingkan dengan **Tailwind CSS v4**. Paket ini sepenuhnya menganut asas *Headless UI/Composition Pattern* sehingga memberikan kebebasan merangkai bagi para pengembang (*developer*), dihiasi dengan prinsip desain Material Design 3 (M3) untuk memberikan nuansa premium, bersih, dan modern.
 
 ## Detail Teknikal
 - **Dependensi Utama**: `react`, `react-dom`, `lucide-react` (untuk ikonografi), `clsx` & `tailwind-merge` (untuk penggabungan gaya adaptif kelas Tailwind).
@@ -54,8 +54,8 @@ packages/ui/
 Polanya tidak kaku. Kami mengedepankan pembagian blok UI (*composition*) ketimbang meneruskan ratusan *props* ke dalam satu komponen (misal: menghindari `<Card title="..." content="..." footer="..." />`).
 
 ```tsx
-import { Card, CardHeader, CardTitle, CardDescription, CardContent } from '@design-system/ui';
-import { Button } from '@design-system/ui';
+import { Card, CardHeader, CardTitle, CardDescription, CardContent } from '@fachrirezas/ui';
+import { Button } from '@fachrirezas/ui';
 
 export function RevenueCard() {
   return (

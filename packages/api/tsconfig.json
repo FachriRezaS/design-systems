@@ -1,5 +1,5 @@
 {
-  "extends": "@design-system/tsconfig/base.json",
+  "extends": "@fachrirezas/tsconfig/base.json",
   "compilerOptions": {
     "outDir": "dist"
   },

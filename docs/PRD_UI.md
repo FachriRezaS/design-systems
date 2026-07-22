@@ -1,6 +1,6 @@
 # Product Requirement Document (PRD): UI Component Library
 
-* **Library Name:** `@design-system/ui`
+* **Library Name:** `@fachrirezas/ui`
 * **Status:** In Development (Core Components Completed)
 * **Target Audience:** Frontend Engineers
 * **Author / Owner:** Core Frontend Team

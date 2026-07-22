@@ -8,17 +8,17 @@ Proyek ini menggunakan arsitektur monorepo untuk memisahkan tanggung jawab menja
 
 > 💡 **Info Detail:** Untuk spesifikasi teknis dan desain arsitektur mendalam (beserta struktur folder dan daftar komponen), silakan baca [Design Docs](docs/) di direktori `docs/` (terdiri dari `api.md`, `auth.md`, dan `ui.md`).
 
-### 1. `@design-system/ui`
+### 1. `@fachrirezas/ui`
 Pustaka komponen antarmuka yang mengadopsi pedoman **Material Design 3 (M3)**.
 - **Teknologi**: React, Tailwind CSS v4, Radix UI, Framer Motion (jika ada).
 - **Fitur Utama**: Menyediakan komponen dasar atomik (Button, Input, dll), *layout* kompleks (Dashboard Template), dan template *Auth* (Login, Register).
 - **Dokumentasi Visual**: Didukung sepenuhnya oleh **Storybook**.
 
-### 2. `@design-system/api`
+### 2. `@fachrirezas/api`
 Pustaka utilitas untuk komunikasi data dan jaringan.
 - **Fitur Utama**: Fungsi *fetcher* modular untuk REST/GraphQL, *error handling*, dan pencegatan (*interceptors*). Bebas dari kebergantungan komponen UI.
 
-### 3. `@design-system/auth`
+### 3. `@fachrirezas/auth`
 Pustaka manajemen sesi pengguna.
 - **Fitur Utama**: Fungsi penyimpan token, *login/logout handler*, pengelolaan sesi aplikasi, dan *hooks* (jika menggunakan React) yang dapat di-*plug-and-play*.
 
@@ -54,12 +54,12 @@ pnpm run build
 
 Setelah Anda mem-build proyek atau menginstalnya sebagai *dependencies* di proyek lain, Anda dapat mengimpor fungsi dan komponen dari *packages* ini ke dalam aplikasi utama Anda layaknya pustaka biasa.
 
-### 1. Menggunakan UI Components (`@design-system/ui`)
+### 1. Menggunakan UI Components (`@fachrirezas/ui`)
 Pastikan Anda telah mengimpor *stylesheet* utama di *entry point* aplikasi Anda agar gaya CSS terterapkan.
 
 ```tsx
-import '@design-system/ui/dist/ui.css'; // Sesuaikan dengan output build
-import { Button, Badge, DashboardTemplate } from '@design-system/ui';
+import '@fachrirezas/ui/dist/ui.css'; // Sesuaikan dengan output build
+import { Button, Badge, DashboardTemplate } from '@fachrirezas/ui';
 
 function App() {
   return (
@@ -68,12 +68,12 @@ function App() {
 }
 ```
 
-### 2. Menggunakan API (`@design-system/api`)
+### 2. Menggunakan API (`@fachrirezas/api`)
 Gunakan utilitas *fetcher* untuk melakukan panggilan jaringan standar secara konsisten.
 
 ```ts
-import { createHttpClient, createRequestSignal } from '@design-system/api';
-import { sessionStore } from '@design-system/auth';
+import { createHttpClient, createRequestSignal } from '@fachrirezas/api';
+import { sessionStore } from '@fachrirezas/auth';
 
 // Inisialisasi API klien terpusat (otomatis mengurus header Authorization & Retry)
 const api = createHttpClient({
@@ -93,11 +93,11 @@ async function getData() {
 }
 ```
 
-### 3. Menggunakan Auth (`@design-system/auth`)
+### 3. Menggunakan Auth (`@fachrirezas/auth`)
 Panggil fungsi manajemen *session* untuk menangani token autentikasi secara modular.
 
 ```ts
-import { OAuthClient, sessionStore } from '@design-system/auth';
+import { OAuthClient, sessionStore } from '@fachrirezas/auth';
 
 // 1. Inisialisasi Klien OAuth (PKCE)
 const authClient = new OAuthClient({

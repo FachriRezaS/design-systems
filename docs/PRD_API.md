@@ -1,6 +1,6 @@
 # Product Requirement Document (PRD): API Client Library
 
-* **Library Name:** `@design-system/api`
+* **Library Name:** `@fachrirezas/api`
 * **Status:** In Development (Completed)
 * **Target Audience:** Frontend Engineers
 * **Author / Owner:** Core Frontend Team

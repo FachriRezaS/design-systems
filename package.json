@@ -7,7 +7,7 @@
     "lint": "turbo run lint",
     "test": "turbo run test",
     "typecheck": "turbo run typecheck",
-    "storybook": "turbo run storybook --filter=@design-system/ui"
+    "storybook": "turbo run storybook --filter=@fachrirezas/ui"
   },
   "devDependencies": {
     "turbo": "^2.0.0"

@@ -1,7 +1,7 @@
-# @design-system/api
+# @fachrirezas/api
 
 ## Deskripsi
-Paket `@design-system/api` adalah *library* klien HTTP tingkat lanjut yang dibangun di atas `axios`. Paket ini dirancang untuk menyederhanakan komunikasi antara aplikasi klien dan server (API) secara seragam, lengkap dengan penanganan *error* otomatis, dukungan injeksi token dinamis (interceptor), serta kapabilitas percobaan ulang (*auto-retry*) jika sesi otentikasi kedaluwarsa.
+Paket `@fachrirezas/api` adalah *library* klien HTTP tingkat lanjut yang dibangun di atas `axios`. Paket ini dirancang untuk menyederhanakan komunikasi antara aplikasi klien dan server (API) secara seragam, lengkap dengan penanganan *error* otomatis, dukungan injeksi token dinamis (interceptor), serta kapabilitas percobaan ulang (*auto-retry*) jika sesi otentikasi kedaluwarsa.
 
 ## Detail Teknikal
 - **Dependensi Utama**: `axios`
@@ -46,8 +46,8 @@ Sebuah sub-kelas `Error` bawaan JavaScript yang disesuaikan untuk menyimpan:
 ## Contoh Penggunaan
 
 ```typescript
-import { createHttpClient, createRequestSignal } from '@design-system/api';
-import { sessionStore } from '@design-system/auth';
+import { createHttpClient, createRequestSignal } from '@fachrirezas/api';
+import { sessionStore } from '@fachrirezas/auth';
 
 // 1. Inisialisasi API
 const api = createHttpClient({

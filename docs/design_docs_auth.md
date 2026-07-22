@@ -1,7 +1,7 @@
-# @design-system/auth
+# @fachrirezas/auth
 
 ## Deskripsi
-Paket `@design-system/auth` adalah modul utilitas otentikasi agnostik yang dirancang untuk mendukung alur OAuth2 menggunakan teknik modern **PKCE (Proof Key for Code Exchange)**. Modul ini dibangun murni menggunakan fungsi kriptografi bawaan *browser* (*Web Crypto API*) sehingga sangat ringan dan tidak terikat pada *framework* UI tertentu (dapat digunakan di React, Vue, Vanilla JS, dll).
+Paket `@fachrirezas/auth` adalah modul utilitas otentikasi agnostik yang dirancang untuk mendukung alur OAuth2 menggunakan teknik modern **PKCE (Proof Key for Code Exchange)**. Modul ini dibangun murni menggunakan fungsi kriptografi bawaan *browser* (*Web Crypto API*) sehingga sangat ringan dan tidak terikat pada *framework* UI tertentu (dapat digunakan di React, Vue, Vanilla JS, dll).
 
 ## Detail Teknikal
 - **Dependensi Utama**: Tidak ada dependensi pihak ketiga berat. (Memanfaatkan `document.cookie` dan `crypto.subtle`).
@@ -53,7 +53,7 @@ Bantuan eksklusif untuk React. Mengembalikan *state* komponen yang reaktif terha
 ## Contoh Penggunaan (Di dalam Lingkungan React)
 
 ```tsx
-import { useAuth, OAuthClient, generateState, generateCodeVerifier, generateCodeChallenge } from '@design-system/auth';
+import { useAuth, OAuthClient, generateState, generateCodeVerifier, generateCodeChallenge } from '@fachrirezas/auth';
 
 // Inisialisasi klien (lakukan di luar komponen agar tidak dirender berulang)
 const authClient = new OAuthClient({
