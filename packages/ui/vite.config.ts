@@ -14,6 +14,8 @@ const dirname = typeof __dirname !== 'undefined' ? __dirname : path.dirname(file
 const externalDependencies = [
   ...Object.keys(pkg.dependencies || {}),
   ...Object.keys(pkg.peerDependencies || {}),
+  'react/jsx-runtime',
+  'react/jsx-dev-runtime'
 ];
 
 // More info at: https://storybook.js.org/docs/next/writing-tests/integrations/vitest-addon

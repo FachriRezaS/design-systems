@@ -58,7 +58,7 @@ Setelah Anda mem-build proyek atau menginstalnya sebagai *dependencies* di proye
 Pastikan Anda telah mengimpor *stylesheet* utama di *entry point* aplikasi Anda agar gaya CSS terterapkan.
 
 ```tsx
-import '@fachrirezas/ui/dist/ui.css'; // Sesuaikan dengan output build
+import '@fachrirezas/ui/ui.css'; // Sesuaikan dengan output build
 import { Button, Badge, DashboardTemplate } from '@fachrirezas/ui';
 
 function App() {
