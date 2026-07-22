@@ -39,7 +39,7 @@ export const PaginationLink = React.forwardRef<HTMLAnchorElement, PaginationLink
       aria-current={isActive ? "page" : undefined}
       className={cn(
         buttonVariants({
-          variant: isActive ? "outlined" : "text",
+          variant: isActive ? "outline" : "ghost",
           size: size as any,
         }),
         className

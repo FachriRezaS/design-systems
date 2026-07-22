@@ -8,7 +8,6 @@ import {
   DropdownMenuTrigger,
 } from './DropdownMenu';
 import { Button } from '../Button';
-import * as React from 'react';
 
 const meta = {
   title: 'Components/Overlay/DropdownMenu',
@@ -24,7 +23,7 @@ export const Default: Story = {
   render: () => (
     <DropdownMenu>
       <DropdownMenuTrigger asChild>
-        <Button variant="outlined">Open Menu</Button>
+        <Button variant="outline">Open Menu</Button>
       </DropdownMenuTrigger>
       <DropdownMenuContent>
         <DropdownMenuLabel>My Account</DropdownMenuLabel>

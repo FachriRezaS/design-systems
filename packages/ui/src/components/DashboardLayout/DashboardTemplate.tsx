@@ -14,7 +14,7 @@ import { Progress } from '../Progress';
 import { Skeleton } from '../Skeleton';
 import { Badge } from '../Badge';
 import { DatePicker } from '../DatePicker';
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '../Select';
+
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuLabel, DropdownMenuSeparator, DropdownMenuTrigger } from '../DropdownMenu';
 import { Bell, Search, Home, BarChart2, Settings, Users, LogOut, Package, ArrowUpRight, ArrowDownRight, MoreVertical } from 'lucide-react';
 import { cn } from '../../utils/cn';
@@ -110,7 +110,7 @@ export const DashboardTemplate = () => {
               <IconButton
                 icon={<Bell className="w-5 h-5" />}
                 aria-label="Notifications"
-                variant="text"
+                variant="ghost"
                 className="text-gray-500 hover:bg-gray-100"
                 onClick={() => setNotifOpen(true)}
               />
@@ -149,7 +149,7 @@ export const DashboardTemplate = () => {
                 </div>
                 <div className="flex flex-col sm:flex-row sm:items-center gap-3">
                   <DatePicker date={date} onSelect={setDate} className="w-full sm:w-auto" />
-                  <Button variant="filled" className="w-full sm:w-auto">Download Report</Button>
+                  <Button variant="primary" className="w-full sm:w-auto">Download Report</Button>
                 </div>
               </div>
 
@@ -200,7 +200,7 @@ export const DashboardTemplate = () => {
                 <Card className="md:col-span-2 flex flex-col">
                   <CardHeader className="flex flex-row items-center justify-between pb-2 border-b border-gray-100">
                     <CardTitle className="text-xl">Recent Orders</CardTitle>
-                    <IconButton icon={<MoreVertical className="w-4 h-4" />} aria-label="More" variant="text" size="sm" />
+                    <IconButton icon={<MoreVertical className="w-4 h-4" />} aria-label="More" variant="ghost" size="sm" />
                   </CardHeader>
                   <CardContent className="p-0 flex-1 overflow-auto">
                     <DataTable
@@ -254,7 +254,7 @@ export const DashboardTemplate = () => {
             <IconButton
               icon={<span className="text-xl leading-none">&times;</span>}
               aria-label="Close notifications"
-              variant="text"
+              variant="ghost"
               size="sm"
               onClick={() => setNotifOpen(false)}
               className="rounded-full bg-gray-100 hover:bg-gray-200"

@@ -1,7 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/react';
 import { ErrorState } from './ErrorState';
 import { Button } from '../Button';
-import * as React from 'react';
 
 const meta = {
   title: 'Components/Feedback/ErrorState',
@@ -15,6 +14,6 @@ type Story = StoryObj<typeof meta>;
 
 export const Default: Story = {
   args: {
-    action: <Button variant="outlined">Try Again</Button>,
+    action: <Button variant="outline">Try Again</Button>,
   },
 };

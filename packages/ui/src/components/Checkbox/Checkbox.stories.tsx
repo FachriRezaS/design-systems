@@ -1,6 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/react';
 import { Checkbox } from './Checkbox';
-import * as React from 'react';
 
 const meta = {
   title: 'Components/Form/Checkbox',

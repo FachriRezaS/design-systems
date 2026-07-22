@@ -92,7 +92,7 @@ export const AlertDialogAction = React.forwardRef<
 >(({ className, ...props }, ref) => (
   <AlertDialogPrimitive.Action
     ref={ref}
-    className={cn(buttonVariants({ variant: 'danger' }), className)}
+    className={cn(buttonVariants({ variant: 'primary' }), 'bg-error text-on-error hover:bg-error/90', className)}
     {...props}
   />
 ));

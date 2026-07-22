@@ -2,7 +2,6 @@ import type { Meta, StoryObj } from '@storybook/react';
 import { EmptyState } from './EmptyState';
 import { Button } from '../Button';
 import { FileQuestion } from 'lucide-react';
-import * as React from 'react';
 
 const meta = {
   title: 'Components/Feedback/EmptyState',

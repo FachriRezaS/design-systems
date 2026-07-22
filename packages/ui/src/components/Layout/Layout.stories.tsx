@@ -1,6 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/react';
 import { Layout, LayoutHeader, LayoutContent, LayoutFooter } from './Layout';
-import * as React from 'react';
 
 const meta = {
   title: 'Components/Layout/Layout',

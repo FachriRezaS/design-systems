@@ -12,34 +12,34 @@ const meta = {
 } satisfies Meta<typeof AuthLayout>;
 
 export default meta;
-type Story = StoryObj<typeof meta>;
+
 
 // --- Full Templates ---
 
-export const LoginCentered: Story = {
+export const LoginCentered= {
   render: () => <LoginTemplate layout="centered" showSocialAuth={true} />,
 };
 
-export const LoginSplit: Story = {
+export const LoginSplit= {
   render: () => <LoginTemplate layout="split" showSocialAuth={true} />,
 };
 
-export const LoginWithoutSocial: Story = {
+export const LoginWithoutSocial= {
   render: () => <LoginTemplate layout="centered" showSocialAuth={false} />,
 };
 
-export const Register: Story = {
+export const Register= {
   render: () => <RegisterTemplate layout="centered" showSocialAuth={true} />,
 };
 
-export const ResetPassword: Story = {
+export const ResetPassword= {
   render: () => <ResetPasswordTemplate layout="centered" />,
 };
 
 // --- Individual Atomic Components ---
 // Wrapping them in a Card so they look good in Storybook
 
-export const AtomicLoginForm: Story = {
+export const AtomicLoginForm= {
   name: 'Component: Login Form',
   render: () => (
     <div className="p-8 max-w-sm mx-auto">
@@ -48,7 +48,7 @@ export const AtomicLoginForm: Story = {
   ),
 };
 
-export const AtomicRegisterForm: Story = {
+export const AtomicRegisterForm= {
   name: 'Component: Register Form',
   render: () => (
     <div className="p-8 max-w-sm mx-auto">
@@ -57,7 +57,7 @@ export const AtomicRegisterForm: Story = {
   ),
 };
 
-export const AtomicResetPasswordForm: Story = {
+export const AtomicResetPasswordForm= {
   name: 'Component: Reset Password Form',
   render: () => (
     <div className="p-8 max-w-sm mx-auto">
@@ -66,7 +66,7 @@ export const AtomicResetPasswordForm: Story = {
   ),
 };
 
-export const AtomicSocialButtons: Story = {
+export const AtomicSocialButtons= {
   name: 'Component: Social Buttons',
   render: () => (
     <div className="p-8 max-w-sm mx-auto bg-surface-container-lowest">

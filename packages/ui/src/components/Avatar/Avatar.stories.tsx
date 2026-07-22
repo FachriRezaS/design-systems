@@ -1,6 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/react';
 import { Avatar, AvatarImage, AvatarFallback } from './Avatar';
-import * as React from 'react';
 
 const meta = {
   title: 'Components/Data Display/Avatar',

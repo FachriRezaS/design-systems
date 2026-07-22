@@ -1,6 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/react';
 import { ImageViewer } from './ImageViewer';
-import * as React from 'react';
 
 const meta = {
   title: 'Components/Feedback/ImageViewer',

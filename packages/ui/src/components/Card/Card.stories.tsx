@@ -1,7 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/react';
 import { Card, CardHeader, CardFooter, CardTitle, CardDescription, CardContent } from './Card';
 import { Button } from '../Button';
-import * as React from 'react';
 
 const meta = {
   title: 'Components/Card',
@@ -29,8 +28,8 @@ const CardTemplate = (args: any) => (
       <p className="text-sm text-on-surface-variant">Form goes here...</p>
     </CardContent>
     <CardFooter className="flex justify-between">
-      <Button variant="text">Cancel</Button>
-      <Button variant="filled">Deploy</Button>
+      <Button variant="ghost">Cancel</Button>
+      <Button variant="primary">Deploy</Button>
     </CardFooter>
   </Card>
 );

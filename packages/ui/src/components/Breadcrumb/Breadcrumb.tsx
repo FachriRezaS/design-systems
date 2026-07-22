@@ -2,7 +2,7 @@ import * as React from 'react';
 import { cn } from '../../utils/cn';
 import { ChevronRight, MoreHorizontal } from 'lucide-react';
 
-export const Breadcrumb = React.forwardRef<HTMLNavElement, React.HTMLAttributes<HTMLNavElement>>(
+export const Breadcrumb = React.forwardRef<HTMLElement, React.HTMLAttributes<HTMLElement>>(
   ({ ...props }, ref) => <nav ref={ref} aria-label="breadcrumb" {...props} />
 );
 Breadcrumb.displayName = 'Breadcrumb';

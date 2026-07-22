@@ -1,6 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/react';
 import { Breadcrumb, BreadcrumbList, BreadcrumbItem, BreadcrumbLink, BreadcrumbSeparator, BreadcrumbPage, BreadcrumbEllipsis } from './Breadcrumb';
-import * as React from 'react';
 
 const meta = {
   title: 'Components/Navigation/Breadcrumb',

@@ -15,16 +15,16 @@ const meta = {
 } satisfies Meta<typeof DashboardLayout>;
 
 export default meta;
-type Story = StoryObj<typeof meta>;
+
 
 // The monolithic, ready-to-use template
-export const FullTemplate: Story = {
+export const FullTemplate= {
   name: 'Full Dashboard Template',
   render: () => <DashboardTemplate />,
 };
 
 // The barebones structure showing how to compose the dashboard
-export const EmptyStructure: Story = {
+export const EmptyStructure= {
   name: 'Structural Shell',
   render: () => (
     <div className="bg-gray-50 min-h-screen">

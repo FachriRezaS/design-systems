@@ -19,7 +19,7 @@ export const Default: Story = {
         {/* We use a span wrapping the button because PopoverTrigger already renders a button if not using asChild logic properly without Radix. 
             Since we didn't implement fully functional asChild/Slot, we'll just style the button directly or wrap it. */}
         <div className="inline-block" role="button">
-          <Button variant="outlined">Open Popover</Button>
+          <Button variant="outline">Open Popover</Button>
         </div>
       </PopoverTrigger>
       <PopoverContent className="w-80">

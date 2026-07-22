@@ -1,4 +1,3 @@
-import * as React from 'react';
 import { AuthLayout } from './AuthLayout';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle, CardFooter } from '../Card';
 import { Button } from '../Button';
@@ -29,11 +28,11 @@ const MicrosoftIcon = () => (
 
 export const SocialButtons = () => (
   <div className="flex flex-col gap-3 w-full">
-    <Button variant="outlined" className="w-full flex items-center justify-center gap-2">
+    <Button variant="outline" className="w-full flex items-center justify-center gap-2">
       <GoogleIcon />
       Continue with Google
     </Button>
-    <Button variant="outlined" className="w-full flex items-center justify-center gap-2">
+    <Button variant="outline" className="w-full flex items-center justify-center gap-2">
       <MicrosoftIcon />
       Continue with Microsoft
     </Button>
@@ -67,7 +66,7 @@ export const LoginForm = () => (
         Remember me for 30 days
       </label>
     </div>
-    <Button type="submit" variant="filled" className="w-full">Sign In</Button>
+    <Button type="submit" variant="primary" className="w-full">Sign In</Button>
   </form>
 );
 
@@ -91,7 +90,7 @@ export const RegisterForm = () => (
         I agree to the <a href="#" className="text-primary hover:underline">Terms of Service</a> and <a href="#" className="text-primary hover:underline">Privacy Policy</a>
       </label>
     </div>
-    <Button type="submit" variant="filled" className="w-full">Create Account</Button>
+    <Button type="submit" variant="primary" className="w-full">Create Account</Button>
   </form>
 );
 
@@ -101,7 +100,7 @@ export const ResetPasswordForm = () => (
       <label className="text-sm font-medium text-on-surface">Email Address</label>
       <Input type="email" placeholder="Enter your registered email" required />
     </div>
-    <Button type="submit" variant="filled" className="w-full">Send Reset Link</Button>
+    <Button type="submit" variant="primary" className="w-full">Send Reset Link</Button>
   </form>
 );
 

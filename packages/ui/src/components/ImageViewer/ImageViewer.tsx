@@ -1,5 +1,5 @@
 import * as React from 'react';
-import { cn } from '../../utils/cn';
+
 import { X, ZoomIn, ZoomOut } from 'lucide-react';
 import { IconButton } from '../IconButton';
 

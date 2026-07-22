@@ -11,9 +11,9 @@ const meta = {
 } satisfies Meta<typeof TagInput>;
 
 export default meta;
-type Story = StoryObj<typeof meta>;
 
-export const Default: Story = {
+
+export const Default= {
   render: () => {
     const [tags, setTags] = React.useState<string[]>(['React', 'Tailwind']);
     return (
@@ -25,7 +25,7 @@ export const Default: Story = {
   },
 };
 
-export const MaxTags: Story = {
+export const MaxTags= {
   render: () => {
     const [tags, setTags] = React.useState<string[]>(['HTML', 'CSS']);
     return (

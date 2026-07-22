@@ -1,6 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/react';
 import { Alert, AlertTitle, AlertDescription } from './Alert';
-import * as React from 'react';
 import { Info, AlertCircle, CheckCircle2, AlertTriangle } from 'lucide-react';
 
 const meta = {

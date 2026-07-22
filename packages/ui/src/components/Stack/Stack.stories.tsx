@@ -25,7 +25,7 @@ export const Vertical: Story = {
 export const Horizontal: Story = {
   render: () => (
     <Stack direction="row" spacing="md" align="center">
-      <Button variant="outlined">Cancel</Button>
+      <Button variant="outline">Cancel</Button>
       <Button>Save Changes</Button>
     </Stack>
   ),

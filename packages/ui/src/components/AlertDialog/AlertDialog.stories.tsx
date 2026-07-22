@@ -11,7 +11,6 @@ import {
   AlertDialogTrigger,
 } from './AlertDialog';
 import { Button } from '../Button';
-import * as React from 'react';
 
 const meta = {
   title: 'Components/Feedback/AlertDialog',

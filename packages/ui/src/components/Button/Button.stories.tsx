@@ -23,44 +23,44 @@ const meta = {
 export default meta;
 type Story = StoryObj<typeof meta>;
 
-export const Filled: Story = {
+export const Primary: Story = {
   args: {
-    variant: 'filled',
+    variant: 'primary',
     children: 'Button',
   },
 };
 
-export const Elevated: Story = {
+export const Secondary1: Story = {
   args: {
-    variant: 'elevated',
+    variant: 'secondary',
     children: 'Button',
   },
 };
 
-export const Tonal: Story = {
+export const Secondary2: Story = {
   args: {
-    variant: 'tonal',
+    variant: 'secondary',
     children: 'Button',
   },
 };
 
-export const Outlined: Story = {
+export const Outline: Story = {
   args: {
-    variant: 'outlined',
+    variant: 'outline',
     children: 'Button',
   },
 };
 
-export const Text: Story = {
+export const Ghost: Story = {
   args: {
-    variant: 'text',
+    variant: 'ghost',
     children: 'Button',
   },
 };
 
 export const IsLoading: Story = {
   args: {
-    variant: 'filled',
+    variant: 'primary',
     isLoading: true,
     children: 'Loading...',
   },

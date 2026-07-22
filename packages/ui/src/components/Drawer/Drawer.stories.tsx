@@ -1,7 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/react';
 import { Drawer, DrawerContent, DrawerHeader, DrawerFooter, DrawerTitle, DrawerDescription, DrawerTrigger } from './Drawer';
 import { Button } from '../Button';
-import * as React from 'react';
 
 const meta = {
   title: 'Components/Drawer',
@@ -17,7 +16,7 @@ export const Default: Story = {
   render: () => (
     <Drawer>
       <DrawerTrigger asChild>
-        <Button variant="outlined">Open Drawer</Button>
+        <Button variant="outline">Open Drawer</Button>
       </DrawerTrigger>
       <DrawerContent>
         <DrawerHeader>
@@ -31,7 +30,7 @@ export const Default: Story = {
             <p>Main content area of the drawer...</p>
         </div>
         <DrawerFooter>
-          <Button variant="outlined">Cancel</Button>
+          <Button variant="outline">Cancel</Button>
           <Button type="submit">Submit</Button>
         </DrawerFooter>
       </DrawerContent>

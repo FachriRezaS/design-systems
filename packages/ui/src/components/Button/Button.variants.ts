@@ -5,12 +5,13 @@ export const buttonVariants = cva(
   {
     variants: {
       variant: {
-        filled: 'bg-primary text-on-primary hover:bg-primary/90 hover:shadow-m3-elevation-1 focus-visible:ring-primary',
+        primary: 'bg-primary text-on-primary hover:bg-primary/90 hover:shadow-m3-elevation-1 focus-visible:ring-primary',
+        secondary: 'bg-primary-container text-on-primary-container hover:bg-primary-container/80 focus-visible:ring-primary',
+        outline: 'border border-outline bg-surface text-primary hover:bg-primary/10 focus-visible:ring-primary',
+        ghost: 'bg-transparent text-primary hover:bg-primary/10 focus-visible:ring-primary',
+        danger: 'bg-error text-on-error hover:bg-error/90 hover:shadow-m3-elevation-1 focus-visible:ring-error',
         elevated: 'bg-surface-container-low text-primary shadow-m3-elevation-1 hover:shadow-m3-elevation-2 hover:bg-surface-container focus-visible:ring-primary',
-        tonal: 'bg-primary-container text-on-primary-container hover:bg-primary-container/80 focus-visible:ring-primary',
-        outlined: 'border border-outline bg-surface text-primary hover:bg-primary/10 focus-visible:ring-primary',
-        text: 'bg-transparent text-primary hover:bg-primary/10 focus-visible:ring-primary',
-        glass: 'glass glass-hover text-gray-800 focus-visible:ring-gray-300', // Kept for legacy
+        glass: 'glass glass-hover text-gray-800 focus-visible:ring-gray-300',
       },
       size: {
         sm: 'h-9 px-4 text-xs',
@@ -20,9 +21,8 @@ export const buttonVariants = cva(
       },
     },
     defaultVariants: {
-      variant: 'filled',
+      variant: 'primary',
       size: 'md',
     },
   }
 );
-

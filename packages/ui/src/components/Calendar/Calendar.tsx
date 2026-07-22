@@ -23,11 +23,11 @@ export function Calendar({
         caption_label: 'text-base font-bold text-gray-900',
         nav: 'space-x-2 flex items-center',
         button_previous: cn(
-          buttonVariants({ variant: 'text' }),
+          buttonVariants({ variant: 'ghost' }),
           'h-8 w-8 bg-transparent p-0 text-gray-500 hover:text-gray-900 hover:bg-gray-100 transition-colors rounded-full absolute left-1 z-10'
         ),
         button_next: cn(
-          buttonVariants({ variant: 'text' }),
+          buttonVariants({ variant: 'ghost' }),
           'h-8 w-8 bg-transparent p-0 text-gray-500 hover:text-gray-900 hover:bg-gray-100 transition-colors rounded-full absolute right-1 z-10'
         ),
         month_grid: 'w-full border-collapse',
@@ -36,7 +36,7 @@ export function Calendar({
         week: 'flex w-full mt-1.5',
         day: 'h-10 w-10 text-center text-sm p-0 relative [&:has([aria-selected].day-range-end)]:rounded-r-full [&:has([aria-selected].day-outside)]:bg-gray-50 [&:has([aria-selected])]:bg-primary-50 first:[&:has([aria-selected])]:rounded-l-full last:[&:has([aria-selected])]:rounded-r-full focus-within:relative focus-within:z-20',
         day_button: cn(
-          buttonVariants({ variant: 'text' }),
+          buttonVariants({ variant: 'ghost' }),
           'h-10 w-10 p-0 font-medium aria-selected:opacity-100 hover:bg-gray-100 hover:text-gray-900 rounded-full transition-all'
         ),
         range_end: 'day-range-end',

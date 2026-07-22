@@ -44,7 +44,7 @@ const columns = [
   { 
     key: 'role', 
     title: 'Role',
-    sortable: true,
+
     render: (item: any) => (
       <Badge intent={item.role === 'Admin' ? 'primary' : item.role === 'Editor' ? 'secondary' : 'neutral'} variant="soft">
         {item.role}
@@ -54,7 +54,7 @@ const columns = [
   { 
     key: 'status', 
     title: 'Status',
-    sortable: true,
+
     render: (item: any) => (
       <span className={
         item.status === 'Active' ? 'text-green-600 font-medium' : 
@@ -68,11 +68,11 @@ const columns = [
   {
     key: 'actions',
     title: '',
-    render: (item: any) => (
+    render: () => (
       <div className="flex justify-end">
         <DropdownMenu>
           <DropdownMenuTrigger asChild>
-            <IconButton variant="text" size="sm" icon={<MoreHorizontal className="h-4 w-4" />} aria-label="Open menu" />
+            <IconButton variant="ghost" size="sm" icon={<MoreHorizontal className="h-4 w-4" />} aria-label="Open menu" />
           </DropdownMenuTrigger>
           <DropdownMenuContent align="end">
             <DropdownMenuItem className="cursor-pointer">
@@ -102,7 +102,7 @@ export const FullFeatures: Story = {
     data: users,
     keyExtractor: (item: any) => item.id,
     selectable: true,
-    sortable: true, // This is technically per-column, but we can have a story for it
+
     searchable: true,
     searchPlaceholder: "Search users...",
     pagination: true,

@@ -18,7 +18,7 @@ export const Default: Story = {
     description: 'Welcome back! Here is an overview of your store.',
     actions: (
       <>
-        <Button variant="outlined">Export</Button>
+        <Button variant="outline">Export</Button>
         <Button>Create New</Button>
       </>
     ),

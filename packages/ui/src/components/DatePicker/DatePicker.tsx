@@ -31,7 +31,7 @@ export function DatePicker({
     <Popover open={isOpen} onOpenChange={setIsOpen}>
       <PopoverTrigger asChild>
         <Button
-          variant="outlined"
+          variant="outline"
           disabled={disabled}
           className={cn(
             "w-full sm:w-[260px] justify-start text-left font-medium bg-white shadow-sm border-gray-300 hover:bg-gray-50 hover:text-gray-900 transition-all focus:ring-2 focus:ring-primary-500/20",

@@ -3,7 +3,8 @@ import { cn } from '../../utils/cn';
 import { Input } from '../Input';
 import { useOnClickOutside } from '../../hooks/useOnClickOutside';
 
-export interface AutocompleteProps extends Omit<React.InputHTMLAttributes<HTMLInputElement>, 'value' | 'onChange'> {
+export interface AutocompleteProps extends Omit<React.InputHTMLAttributes<HTMLInputElement>, 'value' | 'onChange' | 'size'> {
+  size?: 'sm' | 'md' | 'lg';
   options: { label: string; value: string }[];
   value?: string;
   onChange?: (value: string) => void;

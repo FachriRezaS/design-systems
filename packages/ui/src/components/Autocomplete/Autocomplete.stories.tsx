@@ -10,7 +10,7 @@ const meta = {
 } satisfies Meta<typeof Autocomplete>;
 
 export default meta;
-type Story = StoryObj<typeof meta>;
+
 
 const options = [
   { label: 'Apple', value: 'apple' },
@@ -20,7 +20,7 @@ const options = [
   { label: 'Pineapple', value: 'pineapple' },
 ];
 
-export const Default: Story = {
+export const Default= {
   render: () => {
     const [val, setVal] = React.useState('');
     return (

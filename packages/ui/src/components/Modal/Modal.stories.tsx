@@ -16,7 +16,7 @@ export const Default: Story = {
   render: () => (
     <Modal>
       <ModalTrigger asChild>
-        <Button variant="outlined">Edit Profile</Button>
+        <Button variant="outline">Edit Profile</Button>
       </ModalTrigger>
       <ModalContent>
         <ModalHeader>
@@ -29,8 +29,8 @@ export const Default: Story = {
           <p className="text-sm text-on-surface-variant">Form content goes here...</p>
         </div>
         <ModalFooter>
-          <Button variant="outlined">Cancel</Button>
-          <Button variant="filled" type="submit">Save changes</Button>
+          <Button variant="outline">Cancel</Button>
+          <Button variant="primary" type="submit">Save changes</Button>
         </ModalFooter>
       </ModalContent>
     </Modal>
