@@ -1,6 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/react';
 import { Tabs, TabsList, TabsTrigger, TabsContent } from './Tabs';
-import * as React from 'react';
 
 const meta = {
   title: 'Components/Navigation/Tabs',

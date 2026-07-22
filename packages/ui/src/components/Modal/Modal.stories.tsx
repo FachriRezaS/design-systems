@@ -1,7 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/react';
 import { Modal, ModalContent, ModalHeader, ModalFooter, ModalTitle, ModalDescription, ModalTrigger } from './Modal';
 import { Button } from '../Button';
-import * as React from 'react';
 
 const meta = {
   title: 'Components/Modal',

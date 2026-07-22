@@ -1,7 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/react';
 import { Popover, PopoverContent, PopoverTrigger } from './Popover';
 import { Button } from '../Button';
-import * as React from 'react';
 
 const meta = {
   title: 'Components/Popover',

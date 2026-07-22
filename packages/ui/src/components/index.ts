@@ -42,3 +42,4 @@ export * from './TimePicker';
 export * from './Accordion';
 export * from './Skeleton';
 export * from './Progress';
+export * from './Provider/DesignSystemProvider';

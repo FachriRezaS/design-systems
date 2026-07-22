@@ -1,7 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/react';
 import { RadioGroup, RadioGroupItem } from './RadioGroup';
 import { Label } from '../Label';
-import * as React from 'react';
 
 const meta = {
   title: 'Components/Form/RadioGroup',

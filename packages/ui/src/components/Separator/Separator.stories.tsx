@@ -1,6 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/react';
 import { Separator } from './Separator';
-import * as React from 'react';
 
 const meta = {
   title: 'Components/Navigation/Separator',

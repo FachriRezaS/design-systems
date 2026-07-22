@@ -1,7 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/react';
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from './Tooltip';
 import { Button } from '../Button';
-import * as React from 'react';
 
 const meta = {
   title: 'Components/Overlay/Tooltip',

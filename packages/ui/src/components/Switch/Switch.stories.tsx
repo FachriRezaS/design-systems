@@ -1,7 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/react';
 import { Switch } from './Switch';
 import { Label } from '../Label';
-import * as React from 'react';
 
 const meta = {
   title: 'Components/Form/Switch',

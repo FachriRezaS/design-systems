@@ -1,7 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/react';
 import { PageHeader } from './PageHeader';
 import { Button } from '../Button';
-import * as React from 'react';
 
 const meta = {
   title: 'Components/Layout/PageHeader',

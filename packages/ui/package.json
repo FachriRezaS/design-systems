@@ -10,10 +10,14 @@
       "import": "./dist/ui.es.js",
       "require": "./dist/ui.cjs.js"
     },
-    "./style.css": "./dist/style.css"
+    "./style.css": "./dist/ui.css",
+    "./ui.css": "./dist/ui.css",
+    "./theme.css": "./dist/theme.css",
+    "./tailwind.preset.js": "./tailwind.preset.js"
   },
   "files": [
-    "dist"
+    "dist",
+    "tailwind.preset.js"
   ],
   "directories": {
     "doc": "docs"
@@ -34,6 +38,7 @@
     "@storybook/addon-docs": "^10.5.3",
     "@storybook/addon-mcp": "^0.7.0",
     "@storybook/addon-vitest": "^10.5.3",
+    "@storybook/react": "^10.5.3",
     "@storybook/react-vite": "^10.5.3",
     "@tailwindcss/postcss": "^4.3.3",
     "@types/node": "^26.1.1",
@@ -46,7 +51,6 @@
     "autoprefixer": "^10.5.4",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "lucide-react": "^1.25.0",
     "playwright": "^1.61.1",
     "postcss": "^8.5.20",
     "react": "^19.2.7",
@@ -60,6 +64,7 @@
     "vitest": "^4.1.10"
   },
   "peerDependencies": {
+    "lucide-react": "^1.25.0",
     "react": "^18.0.0 || ^19.0.0",
     "react-dom": "^18.0.0 || ^19.0.0"
   },

@@ -7,7 +7,14 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { storybookTest } from '@storybook/addon-vitest/vitest-plugin';
 import { playwright } from '@vitest/browser-playwright';
+import pkg from './package.json' with { type: 'json' };
+
 const dirname = typeof __dirname !== 'undefined' ? __dirname : path.dirname(fileURLToPath(import.meta.url));
+
+const externalDependencies = [
+  ...Object.keys(pkg.dependencies || {}),
+  ...Object.keys(pkg.peerDependencies || {}),
+];
 
 // More info at: https://storybook.js.org/docs/next/writing-tests/integrations/vitest-addon
 export default defineConfig({
@@ -16,13 +23,13 @@ export default defineConfig({
   })],
   build: {
     lib: {
-      entry: resolve(__dirname, 'src/index.ts'),
+      entry: resolve(dirname, 'src/index.ts'),
       name: 'UI',
       formats: ['es', 'cjs'],
       fileName: format => `ui.${format}.js`
     },
     rollupOptions: {
-      external: ['react', 'react-dom', 'tailwindcss'],
+      external: (id) => externalDependencies.some(dep => id === dep || id.startsWith(dep + '/')),
       output: {
         globals: {
           react: 'React',

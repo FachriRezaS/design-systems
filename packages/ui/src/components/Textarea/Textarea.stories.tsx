@@ -1,7 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/react';
 import { Textarea } from './Textarea';
 import { Label } from '../Label';
-import * as React from 'react';
 
 const meta = {
   title: 'Components/Form Controls/Textarea',

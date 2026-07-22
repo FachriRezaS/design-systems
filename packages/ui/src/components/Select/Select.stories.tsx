@@ -8,7 +8,6 @@ import {
   SelectTrigger,
   SelectValue,
 } from './Select';
-import * as React from 'react';
 
 const meta = {
   title: 'Components/Form/Select',

@@ -8,7 +8,6 @@ import {
   PaginationEllipsis, 
   PaginationNext 
 } from './Pagination';
-import * as React from 'react';
 
 const meta = {
   title: 'Components/Navigation/Pagination',
